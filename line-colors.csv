@@ -3068,13 +3068,16 @@ nvv-kassel-bus,26,,,#00693a,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
 nvv-kassel-bus,27,,,#a4718c,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
 nvv-kassel-bus,28,,,#ee5942,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
 nvv-kassel-bus,29,,,#319a6b,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,30,,,#f79e19,#ffffff,,rectangle,,13451,ARGE SFB
-nvv-kassel-bus,31,,,#ee6d84,#ffffff,,rectangle,,13451,ARGE SFB
-nvv-kassel-bus,32,,,#007dc5,#ffffff,,rectangle,,13451,ARGE SFB
-nvv-kassel-bus,33,,,#7371b5,#ffffff,,rectangle,,13451,ARGE SFB
-nvv-kassel-bus,35,,,#b56d10,#ffffff,,rectangle,,9238,Käberich Omnibusbetrieb
-nvv-kassel-bus,37,,,#942410,#ffffff,,rectangle,,9238,Käberich Omnibusbetrieb
-nvv-kassel-bus,38,,,#ee008c,#ffffff,,rectangle,,9238,Käberich Omnibusbetrieb
+nvv-kassel-bus,30,,,#f79e19,#ffffff,,circle,,13451,ARGE SFB
+nvv-kassel-bus,31,,,#ee6d84,#ffffff,,circle,,13451,ARGE SFB
+nvv-kassel-bus,32,,,#007dc5,#ffffff,,circle,,13451,ARGE SFB
+nvv-kassel-bus,33,,,#7371b5,#ffffff,,circle,,13451,ARGE SFB
+nvv-kassel-bus,35,,,#b56d10,#ffffff,,circle,,9238,Käberich Omnibusbetrieb
+nvv-kassel-bus,37,,,#942410,#ffffff,,circle,,9238,Käberich Omnibusbetrieb
+nvv-kassel-bus,38,,,#ee008c,#ffffff,,circle,,9238,Käberich Omnibusbetrieb
+nvv-kassel-bus,40,,,#31a2de,#ffffff,,circle,,9287,DB Regio Bus Mitte
+nvv-kassel-bus,52,,,#ada652,#ffffff,,circle,,9230,HLB Hesssnbus Kassel
+nvv-kassel-bus,55,,,#ee85b5,#ffffff,,circle,,9230,HLB Hessenbus Kasssl
 nvv-kassel-tram,1,,,#009640,#ffffff,,rectangle,,9142,KVG Tram
 nvv-kassel-tram,2,,,#ffffff,#0069b4,#0069b4,rectangle,,9142,KVG Tram
 nvv-kassel-tram,3,,,#94c11e,#ffffff,,rectangle,,9142,KVG Tram
