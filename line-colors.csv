@@ -3052,32 +3052,45 @@ nvs,16,,5-vwmbus-16,#a65a44,#ffffff,,pill,,8219,Schwerin Bus
 nvs,17,,5-vwmbus-17,#afca05,#ffffff,,pill,,8219,Schwerin Bus
 nvs,18,,5-vwmbus-18,#00963f,#ffffff,,pill,,8219,Schwerin Bus
 nvs,19,,5-vwmbus-19,#f7a940,#ffffff,,pill,,8219,Schwerin Bus
-nvv-kassel-bus,10,,,#735da4,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,11,,,#427dc5,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,12,,,#0055a4,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,13,,,#73c69c,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,14,,,#f7a619,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,16,,,#6bc6de,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,17,,,#c5a69c,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,21,,,#9cca3a,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,22,,,#19bede,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,23,,,#008a63,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,24,,,#bd3921,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,25,,,#a43d6b,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,26,,,#00693a,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,27,,,#a4718c,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,28,,,#ee5942,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
-nvv-kassel-bus,29,,,#319a6b,#ffffff,,circle,,9142,Kasseler Verkehrs-Gesellschaft
+nvv-kassel-bus,10,,,#735da4,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,11,,,#427dc5,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,12,,,#0055a4,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,13,,,#73c69c,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,14,,,#f7a619,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,16,,,#6bc6de,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,17,,,#c5a69c,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,21,,,#9cca3a,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,22,,,#19bede,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,23,,,#008a63,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,24,,,#bd3921,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,25,,,#a43d6b,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,26,,,#00693a,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,27,,,#a4718c,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,28,,,#ee5942,#ffffff,,circle,,9141,KVG Bus
+nvv-kassel-bus,29,,,#319a6b,#ffffff,,circle,,9141,KVG Bus
 nvv-kassel-bus,30,,,#f79e19,#ffffff,,circle,,13451,ARGE SFB
 nvv-kassel-bus,31,,,#ee6d84,#ffffff,,circle,,13451,ARGE SFB
 nvv-kassel-bus,32,,,#007dc5,#ffffff,,circle,,13451,ARGE SFB
 nvv-kassel-bus,33,,,#7371b5,#ffffff,,circle,,13451,ARGE SFB
+nvv-kassel-bus,34,,,#528e3e,#ffffff,,circle,,13451,ARGE SFB
 nvv-kassel-bus,35,,,#b56d10,#ffffff,,circle,,9238,Käberich Omnibusbetrieb
 nvv-kassel-bus,37,,,#942410,#ffffff,,circle,,9238,Käberich Omnibusbetrieb
 nvv-kassel-bus,38,,,#ee008c,#ffffff,,circle,,9238,Käberich Omnibusbetrieb
 nvv-kassel-bus,40,,,#31a2de,#ffffff,,circle,,9287,DB Regio Bus Mitte
+nvv-kassel-bus,41,,,#b51c8c,#ffffff,,circle,,9287,DB Regio Bus Mitte
+nvv-kassel-bus,42,,,#ee5921,#ffffff,,circle,,9287,DB Regio Bus Mitte
+nvv-kassel-bus,43,,,#73b629,#ffffff,,circle,,9287,DB Regio Bus Mitte
+nvv-kassel-bus,44,,,#df79200,#ffffff,,circle,,9287,DB Regio Bus Mitte
+nvv-kassel-bus,47,,,#8c1873,#ffffff,,circle,,9287,DB Regio Bus Mitte
+nvv-kassel-bus,48,,,#8c1873,#ffffff,,circle,,9287,DB Regio Bus Mitte
 nvv-kassel-bus,52,,,#ada652,#ffffff,,circle,,9230,HLB Hesssnbus Kassel
 nvv-kassel-bus,55,,,#ee85b5,#ffffff,,circle,,9230,HLB Hessenbus Kasssl
+nvv-kassel-bus,100,,,#736d6b,#ffffff,,circle,,9229,Reisedienst Bonte
+nvv-kassel-bus,110,,,#842084,#ffffff,,circle,,9229,Reisedienst Bonte
+nvv-kassel-bus,200,,,#849e94,#ffffff,,circle,,13452,Frölich Linie
+nvv-kassel-bus,210,,,#8b1878,#ffffff,,circle,,9287,DB Regio Bus Mitte
+nvv-kassel-bus,220,,,#8b1878,#ffffff,,circle,,9215,Omnibusbetrieb Sallwey
+nvv-kassel-bus,500,,,#295573,#ffffff,,circle,,14136,BKW Bad Wildungen
 nvv-kassel-tram,1,,,#009640,#ffffff,,rectangle,,9142,KVG Tram
 nvv-kassel-tram,2,,,#ffffff,#0069b4,#0069b4,rectangle,,9142,KVG Tram
 nvv-kassel-tram,3,,,#94c11e,#ffffff,,rectangle,,9142,KVG Tram
@@ -7106,7 +7119,7 @@ vvs-fmo,209,,,#bb529f,#ffffff,,rectangle,Q142610936,7996,Privatunternehmer-Bus (
 vvs-fmo,209A,,,#bb529f,#ffffff,,rectangle,Q142610938,7996,Privatunternehmer-Bus (VVS)
 vvs-fmo,216,,,#352e8c,#ffffff,,rectangle,Q142610940,7996,Privatunternehmer-Bus (VVS)
 vvs-fmo,218,,,#184685,#ffffff,,rectangle,Q142610942,7996,Privatunternehmer-Bus (VVS)
-vvs-fmo,367,,,#e3000a,#ffffff,,rectangle,Q142610945,7996,Privatunternehmer-Bus (VVS
+vvs-fmo,367,,,#e3000a,#ffffff,,rectangle,Q142610945,7996,Privatunternehmer-Bus (VVS)
 vvs-fmo,367A,,,#e3000a,#ffffff,,rectangle,Q142610947,7996,Privatunternehmer-Bus (VVS)
 vvs-fmo,443,friedrich-muller-omnibusunternehmen-gmbh,5-rbgfmo-443,#009097,#ffffff,,rectangle,Q142610950,7996,Privatunternehmer-Bus (VVS)
 vvs-fmo,444,friedrich-muller-omnibusunternehmen-gmbh,5-rbgfmo-444,#415b70,#ffffff,,rectangle,Q142610953,7996,Privatunternehmer-Bus (VVS)

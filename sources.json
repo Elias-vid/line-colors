@@ -3151,7 +3151,19 @@
             {
                 "name": "Liniennetz KasselPlus",
                 "source": "https://www.nvv.de/fileadmin/nvv/data/2._Fahrtinfo/4._Liniennetz/Liniennetz_KasselPlus_Topographisch.pdf"
-            }
+            },
+            {
+                "name": "Liniennetz Witzenhausen",
+                "source": "https://www.nvv.de/fileadmin/nvv/data/2._Fahrtinfo/4._Liniennetz/Liniennetz_Witzenhausen.pdf"
+            },
+            {
+                "name": "Liniennetz Vellmar",
+                "source": "https://www.nvv.de/fileadmin/nvv/data/2._Fahrtinfo/4._Liniennetz/Liniennetz_Vellmar.pdf"
+            },
+            {
+                "name": "Liniennetz Kassel Nordost",
+                "source": "https://www.nvv.de/fileadmin/nvv/data/2._Fahrtinfo/4._Liniennetz/Liniennetz_Kassel_Nordost_topografisch.pdf"
+            },
         ]
     },    
     {
